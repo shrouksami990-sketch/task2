@@ -1,5 +1,5 @@
-{ (function welcomeMessage)
+function welcomeMessage() {
  alert("Welcome to my
-       website! thank you for 
- visiting.");
+       website! thank you for
+  visiting.");
 }
